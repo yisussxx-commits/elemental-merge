@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Elemental Merge</string>
+    <string name="title_activity_main">Elemental Merge</string>
+    <string name="package_name">com.elementalmerge.game</string>
+    <string name="custom_url_scheme">com.elementalmerge.game</string>
+</resources>

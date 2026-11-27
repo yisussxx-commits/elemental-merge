@@ -1,0 +1,12 @@
+{
+  "appId": "com.elementalmerge.game",
+  "appName": "Elemental Merge",
+  "webDir": "www",
+  "backgroundColor": "#0b0e24",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "specials": {
+    "unlockStage": 8,
+    "unlockEndlessWave": 5,
+    "maxShare": 0.4,
+    "slowPct": 0.25,
+    "slowSec": 3,
+    "poisonAtk": 0.25,
+    "poisonSec": 4,
+    "healReduce": 0.25,
+    "healReduceSec": 4,
+    "impCenter": 2,
+    "impAdjacent": 1,
+    "wardShield": 0.25,
+    "bruteHpPct": 0.4,
+    "bruteAs": 1.35,
+    "bruteAtk": 1.25
+  },
+  "enemies": [
+    {
+      "id": "imp",
+      "base": "fire",
+      "hpm": 0.7,
+      "atkm": 1,
+      "asm": 1,
+      "bonus": 0.28,
+      "sprite": "enemy_imp",
+      "palette": "enemy_imp"
+    },
+    {
+      "id": "striker",
+      "base": "wind",
+      "hpm": 0.75,
+      "atkm": 1.2,
+      "asm": 1,
+      "bonus": 0.26,
+      "sprite": "enemy_striker",
+      "palette": "enemy_striker"
+    },
+    {
+      "id": "warder",
+      "base": "earth",
+      "hpm": 1,
+      "atkm": 0.8,
+      "asm": 1,
+      "bonus": 0.14,
+      "sprite": "enemy_warder",
+      "palette": "enemy_warder"
+    },
+    {
+      "id": "hexer",
+      "base": "water",
+      "hpm": 0.8,
+      "atkm": 0.9,
+      "asm": 1,
+      "bonus": 0.06,
+      "sprite": "enemy_hexer",
+      "palette": "enemy_hexer"
+    },
+    {
+      "id": "spitter",
+      "base": "earth",
+      "hpm": 0.9,
+      "atkm": 0.9,
+      "asm": 1,
+      "bonus": -0.12,
+      "sprite": "enemy_spitter",
+      "palette": "enemy_spitter"
+    },
+    {
+      "id": "brute",
+      "base": "fire",
+      "hpm": 1.1,
+      "atkm": 1,
+      "asm": 0.9,
+      "bonus": 0.08,
+      "sprite": "enemy_brute",
+      "palette": "enemy_brute"
+    }
+  ]
+}

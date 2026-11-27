@@ -1,0 +1,246 @@
+{
+  "rewardGems": 15,
+  "entries": [
+    {
+      "id": "u_fire_1",
+      "kind": "unit",
+      "unitId": "fire_1",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_fire_2",
+      "kind": "unit",
+      "unitId": "fire_2",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_fire_3",
+      "kind": "unit",
+      "unitId": "fire_3",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_fire_4",
+      "kind": "unit",
+      "unitId": "fire_4",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_water_1",
+      "kind": "unit",
+      "unitId": "water_1",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_water_2",
+      "kind": "unit",
+      "unitId": "water_2",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_water_3",
+      "kind": "unit",
+      "unitId": "water_3",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_water_4",
+      "kind": "unit",
+      "unitId": "water_4",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_earth_1",
+      "kind": "unit",
+      "unitId": "earth_1",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_earth_2",
+      "kind": "unit",
+      "unitId": "earth_2",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_earth_3",
+      "kind": "unit",
+      "unitId": "earth_3",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_earth_4",
+      "kind": "unit",
+      "unitId": "earth_4",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_wind_1",
+      "kind": "unit",
+      "unitId": "wind_1",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_wind_2",
+      "kind": "unit",
+      "unitId": "wind_2",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_wind_3",
+      "kind": "unit",
+      "unitId": "wind_3",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_wind_4",
+      "kind": "unit",
+      "unitId": "wind_4",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_lightning_1",
+      "kind": "unit",
+      "unitId": "lightning_1",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_lightning_2",
+      "kind": "unit",
+      "unitId": "lightning_2",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_lightning_3",
+      "kind": "unit",
+      "unitId": "lightning_3",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_lightning_4",
+      "kind": "unit",
+      "unitId": "lightning_4",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_wood",
+      "kind": "unit",
+      "unitId": "wood",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_ice",
+      "kind": "unit",
+      "unitId": "ice",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_lava",
+      "kind": "unit",
+      "unitId": "lava",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_firestorm",
+      "kind": "unit",
+      "unitId": "firestorm",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_steam",
+      "kind": "unit",
+      "unitId": "steam",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_sand",
+      "kind": "unit",
+      "unitId": "sand",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_plasma",
+      "kind": "unit",
+      "unitId": "plasma",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_tesla",
+      "kind": "unit",
+      "unitId": "tesla",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_magnet",
+      "kind": "unit",
+      "unitId": "magnet",
+      "reward": {
+        "gems": 15
+      }
+    },
+    {
+      "id": "u_tempest",
+      "kind": "unit",
+      "unitId": "tempest",
+      "reward": {
+        "gems": 15
+      }
+    }
+  ],
+  "locked": []
+}

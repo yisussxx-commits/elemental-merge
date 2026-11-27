@@ -1,0 +1,430 @@
+{
+  "tierMult": 2.2,
+  "hybridBonus": 1.1,
+  "crBase": 36,
+  "units": [
+    {
+      "id": "fire_1",
+      "elements": ["fire"],
+      "main": "fire",
+      "tier": 1,
+      "hp": 75,
+      "atk": 14,
+      "as": 1,
+      "skill": "fire",
+      "spriteSet": "fire_1",
+      "palette": "fire",
+      "cr": 36.9
+    },
+    {
+      "id": "fire_2",
+      "elements": ["fire"],
+      "main": "fire",
+      "tier": 2,
+      "hp": 165,
+      "atk": 30.8,
+      "as": 1,
+      "skill": "fire",
+      "spriteSet": "fire_2",
+      "palette": "fire",
+      "cr": 81.3
+    },
+    {
+      "id": "fire_3",
+      "elements": ["fire"],
+      "main": "fire",
+      "tier": 3,
+      "hp": 363,
+      "atk": 67.8,
+      "as": 1,
+      "skill": "fire",
+      "spriteSet": "fire_3",
+      "palette": "fire",
+      "cr": 178.9
+    },
+    {
+      "id": "fire_4",
+      "elements": ["fire"],
+      "main": "fire",
+      "tier": 4,
+      "hp": 799,
+      "atk": 149,
+      "as": 1,
+      "skill": "fire",
+      "spriteSet": "fire_4",
+      "palette": "fire",
+      "cr": 393.4
+    },
+    {
+      "id": "water_1",
+      "elements": ["water"],
+      "main": "water",
+      "tier": 1,
+      "hp": 127,
+      "atk": 8.8,
+      "as": 0.9,
+      "skill": "water",
+      "spriteSet": "water_1",
+      "palette": "water",
+      "cr": 39.6
+    },
+    {
+      "id": "water_2",
+      "elements": ["water"],
+      "main": "water",
+      "tier": 2,
+      "hp": 278,
+      "atk": 19.4,
+      "as": 0.9,
+      "skill": "water",
+      "spriteSet": "water_2",
+      "palette": "water",
+      "cr": 86.9
+    },
+    {
+      "id": "water_3",
+      "elements": ["water"],
+      "main": "water",
+      "tier": 3,
+      "hp": 613,
+      "atk": 42.6,
+      "as": 0.9,
+      "skill": "water",
+      "spriteSet": "water_3",
+      "palette": "water",
+      "cr": 191.2
+    },
+    {
+      "id": "water_4",
+      "elements": ["water"],
+      "main": "water",
+      "tier": 4,
+      "hp": 1348,
+      "atk": 93.7,
+      "as": 0.9,
+      "skill": "water",
+      "spriteSet": "water_4",
+      "palette": "water",
+      "cr": 420.5
+    },
+    {
+      "id": "earth_1",
+      "elements": ["earth"],
+      "main": "earth",
+      "tier": 1,
+      "hp": 175,
+      "atk": 8,
+      "as": 0.8,
+      "skill": "earth",
+      "spriteSet": "earth_1",
+      "palette": "earth",
+      "cr": 35.9
+    },
+    {
+      "id": "earth_2",
+      "elements": ["earth"],
+      "main": "earth",
+      "tier": 2,
+      "hp": 385,
+      "atk": 17.6,
+      "as": 0.8,
+      "skill": "earth",
+      "spriteSet": "earth_2",
+      "palette": "earth",
+      "cr": 79
+    },
+    {
+      "id": "earth_3",
+      "elements": ["earth"],
+      "main": "earth",
+      "tier": 3,
+      "hp": 847,
+      "atk": 38.7,
+      "as": 0.8,
+      "skill": "earth",
+      "spriteSet": "earth_3",
+      "palette": "earth",
+      "cr": 173.7
+    },
+    {
+      "id": "earth_4",
+      "elements": ["earth"],
+      "main": "earth",
+      "tier": 4,
+      "hp": 1863,
+      "atk": 85.2,
+      "as": 0.8,
+      "skill": "earth",
+      "spriteSet": "earth_4",
+      "palette": "earth",
+      "cr": 382.1
+    },
+    {
+      "id": "wind_1",
+      "elements": ["wind"],
+      "main": "wind",
+      "tier": 1,
+      "hp": 70,
+      "atk": 9,
+      "as": 1.6,
+      "skill": "wind",
+      "spriteSet": "wind_1",
+      "palette": "wind",
+      "cr": 36.2
+    },
+    {
+      "id": "wind_2",
+      "elements": ["wind"],
+      "main": "wind",
+      "tier": 2,
+      "hp": 154,
+      "atk": 19.8,
+      "as": 1.6,
+      "skill": "wind",
+      "spriteSet": "wind_2",
+      "palette": "wind",
+      "cr": 79.6
+    },
+    {
+      "id": "wind_3",
+      "elements": ["wind"],
+      "main": "wind",
+      "tier": 3,
+      "hp": 339,
+      "atk": 43.6,
+      "as": 1.6,
+      "skill": "wind",
+      "spriteSet": "wind_3",
+      "palette": "wind",
+      "cr": 175.3
+    },
+    {
+      "id": "wind_4",
+      "elements": ["wind"],
+      "main": "wind",
+      "tier": 4,
+      "hp": 745,
+      "atk": 95.8,
+      "as": 1.6,
+      "skill": "wind",
+      "spriteSet": "wind_4",
+      "palette": "wind",
+      "cr": 385.3
+    },
+    {
+      "id": "lightning_1",
+      "elements": ["lightning"],
+      "main": "lightning",
+      "tier": 1,
+      "hp": 66,
+      "atk": 12.7,
+      "as": 1.3,
+      "skill": "lightning",
+      "spriteSet": "lightning_1",
+      "palette": "lightning",
+      "cr": 36.2
+    },
+    {
+      "id": "lightning_2",
+      "elements": ["lightning"],
+      "main": "lightning",
+      "tier": 2,
+      "hp": 145,
+      "atk": 28,
+      "as": 1.3,
+      "skill": "lightning",
+      "spriteSet": "lightning_2",
+      "palette": "lightning",
+      "cr": 79.6
+    },
+    {
+      "id": "lightning_3",
+      "elements": ["lightning"],
+      "main": "lightning",
+      "tier": 3,
+      "hp": 319,
+      "atk": 61.8,
+      "as": 1.3,
+      "skill": "lightning",
+      "spriteSet": "lightning_3",
+      "palette": "lightning",
+      "cr": 175.4
+    },
+    {
+      "id": "lightning_4",
+      "elements": ["lightning"],
+      "main": "lightning",
+      "tier": 4,
+      "hp": 702,
+      "atk": 135.6,
+      "as": 1.3,
+      "skill": "lightning",
+      "spriteSet": "lightning_4",
+      "palette": "lightning",
+      "cr": 385.4
+    },
+    {
+      "id": "wood",
+      "elements": ["water", "earth"],
+      "main": "earth",
+      "tier": 4,
+      "hp": 1698,
+      "atk": 94,
+      "as": 0.85,
+      "skill": "wood",
+      "spriteSet": "wood",
+      "palette": "hybrid_wood",
+      "crModel": {
+        "hpMult": 1.24
+      },
+      "cr": 410.2
+    },
+    {
+      "id": "ice",
+      "elements": ["water", "wind"],
+      "main": "water",
+      "tier": 4,
+      "hp": 1084,
+      "atk": 100,
+      "as": 1.25,
+      "skill": "ice",
+      "spriteSet": "ice",
+      "palette": "hybrid_ice",
+      "crModel": {
+        "dpsMult": 1.3
+      },
+      "cr": 419.7
+    },
+    {
+      "id": "lava",
+      "elements": ["fire", "earth"],
+      "main": "fire",
+      "tier": 4,
+      "hp": 1464,
+      "atk": 129,
+      "as": 0.9,
+      "skill": "lava",
+      "spriteSet": "lava",
+      "palette": "hybrid_lava",
+      "crModel": {
+        "c0": 0.04
+      },
+      "cr": 421.3
+    },
+    {
+      "id": "firestorm",
+      "elements": ["fire", "wind"],
+      "main": "wind",
+      "tier": 4,
+      "hp": 849,
+      "atk": 135,
+      "as": 1.3,
+      "skill": "firestorm",
+      "spriteSet": "firestorm",
+      "palette": "hybrid_firestorm",
+      "crModel": {
+        "c0": 0.3
+      },
+      "cr": 428.2
+    },
+    {
+      "id": "steam",
+      "elements": ["fire", "water"],
+      "main": "fire",
+      "tier": 4,
+      "hp": 1100,
+      "atk": 119,
+      "as": 1.1,
+      "skill": "steam",
+      "spriteSet": "steam",
+      "palette": "hybrid_steam",
+      "crModel": {
+        "c0": 0.25
+      },
+      "cr": 420.4
+    },
+    {
+      "id": "sand",
+      "elements": ["earth", "wind"],
+      "main": "earth",
+      "tier": 4,
+      "hp": 1500,
+      "atk": 104,
+      "as": 0.9,
+      "skill": "sand",
+      "spriteSet": "sand",
+      "palette": "hybrid_sand",
+      "crModel": {
+        "dpsMult": 1.15,
+        "hpMult": 1.1
+      },
+      "cr": 421.4
+    },
+    {
+      "id": "plasma",
+      "elements": ["fire", "lightning"],
+      "main": "fire",
+      "tier": 4,
+      "hp": 1000,
+      "atk": 137.8,
+      "as": 1,
+      "skill": "plasma",
+      "spriteSet": "plasma",
+      "palette": "hybrid_plasma",
+      "crModel": {
+        "dpsMult": 1.25
+      },
+      "cr": 415
+    },
+    {
+      "id": "tesla",
+      "elements": ["water", "lightning"],
+      "main": "water",
+      "tier": 4,
+      "hp": 1150,
+      "atk": 95.2,
+      "as": 1.1,
+      "skill": "tesla",
+      "spriteSet": "tesla",
+      "palette": "hybrid_tesla",
+      "crModel": {
+        "dpsMult": 1.3,
+        "hpMult": 1.1
+      },
+      "cr": 415
+    },
+    {
+      "id": "magnet",
+      "elements": ["earth", "lightning"],
+      "main": "earth",
+      "tier": 4,
+      "hp": 1550,
+      "atk": 99,
+      "as": 0.85,
+      "skill": "magnet",
+      "spriteSet": "magnet",
+      "palette": "hybrid_magnet",
+      "crModel": {
+        "dpsMult": 1.2,
+        "hpMult": 1.1
+      },
+      "cr": 414.9
+    },
+    {
+      "id": "tempest",
+      "elements": ["wind", "lightning"],
+      "main": "wind",
+      "tier": 4,
+      "hp": 900,
+      "atk": 113.9,
+      "as": 1.4,
+      "skill": "tempest",
+      "spriteSet": "tempest",
+      "palette": "hybrid_tempest",
+      "crModel": {
+        "c1": 0.2
+      },
+      "cr": 415
+    }
+  ]
+}

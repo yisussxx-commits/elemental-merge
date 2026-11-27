@@ -1,0 +1,78 @@
+{
+  "rules": {
+    "quietPlayMinutes": 5,
+    "minEasyStageCleared": 3,
+    "perSession": 1,
+    "perDay": 2,
+    "typeCooldownHours": 24,
+    "dismissStreakDisable": 2,
+    "dismissDisableDays": 7,
+    "afterPurchaseQuietHours": 24,
+    "surfaces": ["result", "menu"],
+    "neverInBattle": true,
+    "neverSellOwned": true
+  },
+  "offers": [
+    {
+      "id": "T1",
+      "product": "starter",
+      "trigger": "firstTier4Merge",
+      "durationHours": 72,
+      "maxShows": 1,
+      "repeat": {
+        "afterDays": 7,
+        "bonusGoldPct": 20,
+        "offerId": "T1b"
+      }
+    },
+    {
+      "id": "T2",
+      "product": "gems_s",
+      "trigger": "loseTwice",
+      "durationHours": 24,
+      "perDay": 1,
+      "bonus": {
+        "gems": 50
+      }
+    },
+    {
+      "id": "T3",
+      "product": "mastery",
+      "trigger": "essenceShort",
+      "durationHours": 48,
+      "cooldownDays": 7,
+      "minDay": 3,
+      "shortBy": 5,
+      "nth": 3
+    },
+    {
+      "id": "T4",
+      "product": "piggy",
+      "trigger": "piggyFull",
+      "banner": true,
+      "cooldownDays": 3,
+      "minPiggy": 300
+    },
+    {
+      "id": "T5",
+      "product": "vip",
+      "trigger": "clearEasyCh1",
+      "durationHours": 0,
+      "maxShows": 1
+    },
+    {
+      "id": "T6",
+      "product": "pass",
+      "trigger": "passMilestone5",
+      "durationHours": 48,
+      "cooldownDays": 5
+    },
+    {
+      "id": "T7",
+      "product": "card30",
+      "trigger": "day3",
+      "durationHours": 0,
+      "cooldownDays": 14
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "requiredTier": 3,
+  "recipes": [
+    {
+      "idA": "water",
+      "idB": "earth",
+      "requiredTier": 3,
+      "result": "wood",
+      "mainElement": "earth"
+    },
+    {
+      "idA": "water",
+      "idB": "wind",
+      "requiredTier": 3,
+      "result": "ice",
+      "mainElement": "water"
+    },
+    {
+      "idA": "fire",
+      "idB": "earth",
+      "requiredTier": 3,
+      "result": "lava",
+      "mainElement": "fire"
+    },
+    {
+      "idA": "fire",
+      "idB": "wind",
+      "requiredTier": 3,
+      "result": "firestorm",
+      "mainElement": "wind"
+    },
+    {
+      "idA": "fire",
+      "idB": "water",
+      "requiredTier": 3,
+      "result": "steam",
+      "mainElement": "fire"
+    },
+    {
+      "idA": "earth",
+      "idB": "wind",
+      "requiredTier": 3,
+      "result": "sand",
+      "mainElement": "earth"
+    },
+    {
+      "idA": "fire",
+      "idB": "lightning",
+      "requiredTier": 3,
+      "result": "plasma",
+      "mainElement": "fire"
+    },
+    {
+      "idA": "water",
+      "idB": "lightning",
+      "requiredTier": 3,
+      "result": "tesla",
+      "mainElement": "water"
+    },
+    {
+      "idA": "earth",
+      "idB": "lightning",
+      "requiredTier": 3,
+      "result": "magnet",
+      "mainElement": "earth"
+    },
+    {
+      "idA": "wind",
+      "idB": "lightning",
+      "requiredTier": 3,
+      "result": "tempest",
+      "mainElement": "wind"
+    }
+  ],
+  "locked": []
+}

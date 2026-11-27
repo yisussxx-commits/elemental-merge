@@ -1,0 +1,367 @@
+{
+  "stages": [
+    {
+      "id": 1,
+      "chapter": 1,
+      "index": 1,
+      "type": "normal",
+      "dominant": "fire",
+      "pool": ["fire", "earth", "wind"],
+      "hybrids": false,
+      "bossId": null
+    },
+    {
+      "id": 2,
+      "chapter": 1,
+      "index": 2,
+      "type": "normal",
+      "dominant": "fire",
+      "pool": ["fire", "earth", "wind"],
+      "hybrids": false,
+      "bossId": null
+    },
+    {
+      "id": 3,
+      "chapter": 1,
+      "index": 3,
+      "type": "normal",
+      "dominant": "fire",
+      "pool": ["fire", "earth", "wind"],
+      "hybrids": false,
+      "bossId": null
+    },
+    {
+      "id": 4,
+      "chapter": 1,
+      "index": 4,
+      "type": "mini",
+      "dominant": "fire",
+      "pool": ["fire", "earth", "wind"],
+      "hybrids": false,
+      "bossId": "boss_fire_dragon"
+    },
+    {
+      "id": 5,
+      "chapter": 1,
+      "index": 5,
+      "type": "normal",
+      "dominant": "fire",
+      "pool": ["fire", "earth", "wind"],
+      "hybrids": false,
+      "bossId": null
+    },
+    {
+      "id": 6,
+      "chapter": 1,
+      "index": 6,
+      "type": "normal",
+      "dominant": "fire",
+      "pool": ["fire", "earth", "wind"],
+      "hybrids": false,
+      "bossId": null
+    },
+    {
+      "id": 7,
+      "chapter": 1,
+      "index": 7,
+      "type": "normal",
+      "dominant": "fire",
+      "pool": ["fire", "earth", "wind"],
+      "hybrids": false,
+      "bossId": null
+    },
+    {
+      "id": 8,
+      "chapter": 1,
+      "index": 8,
+      "type": "mini",
+      "dominant": "fire",
+      "pool": ["fire", "earth", "wind"],
+      "hybrids": false,
+      "bossId": "boss_fire_dragon"
+    },
+    {
+      "id": 9,
+      "chapter": 1,
+      "index": 9,
+      "type": "normal",
+      "dominant": "fire",
+      "pool": ["fire", "earth", "wind"],
+      "hybrids": false,
+      "bossId": null
+    },
+    {
+      "id": 10,
+      "chapter": 1,
+      "index": 10,
+      "type": "boss",
+      "dominant": "fire",
+      "pool": ["fire", "earth", "wind"],
+      "hybrids": false,
+      "bossId": "boss_fire_dragon"
+    },
+    {
+      "id": 11,
+      "chapter": 2,
+      "index": 1,
+      "type": "normal",
+      "dominant": "earth",
+      "pool": ["earth", "water", "fire"],
+      "hybrids": false,
+      "bossId": null
+    },
+    {
+      "id": 12,
+      "chapter": 2,
+      "index": 2,
+      "type": "normal",
+      "dominant": "earth",
+      "pool": ["earth", "water", "fire"],
+      "hybrids": false,
+      "bossId": null
+    },
+    {
+      "id": 13,
+      "chapter": 2,
+      "index": 3,
+      "type": "normal",
+      "dominant": "earth",
+      "pool": ["earth", "water", "fire"],
+      "hybrids": false,
+      "bossId": null
+    },
+    {
+      "id": 14,
+      "chapter": 2,
+      "index": 4,
+      "type": "mini",
+      "dominant": "earth",
+      "pool": ["earth", "water", "fire"],
+      "hybrids": false,
+      "bossId": "boss_earth_golem"
+    },
+    {
+      "id": 15,
+      "chapter": 2,
+      "index": 5,
+      "type": "normal",
+      "dominant": "earth",
+      "pool": ["earth", "water", "fire"],
+      "hybrids": false,
+      "bossId": null
+    },
+    {
+      "id": 16,
+      "chapter": 2,
+      "index": 6,
+      "type": "normal",
+      "dominant": "earth",
+      "pool": ["earth", "water", "fire"],
+      "hybrids": false,
+      "bossId": null
+    },
+    {
+      "id": 17,
+      "chapter": 2,
+      "index": 7,
+      "type": "normal",
+      "dominant": "earth",
+      "pool": ["earth", "water", "fire"],
+      "hybrids": false,
+      "bossId": null
+    },
+    {
+      "id": 18,
+      "chapter": 2,
+      "index": 8,
+      "type": "mini",
+      "dominant": "earth",
+      "pool": ["earth", "water", "fire"],
+      "hybrids": false,
+      "bossId": "boss_earth_golem"
+    },
+    {
+      "id": 19,
+      "chapter": 2,
+      "index": 9,
+      "type": "normal",
+      "dominant": "earth",
+      "pool": ["earth", "water", "fire"],
+      "hybrids": false,
+      "bossId": null
+    },
+    {
+      "id": 20,
+      "chapter": 2,
+      "index": 10,
+      "type": "boss",
+      "dominant": "earth",
+      "pool": ["earth", "water", "fire"],
+      "hybrids": false,
+      "bossId": "boss_earth_golem"
+    },
+    {
+      "id": 21,
+      "chapter": 3,
+      "index": 1,
+      "type": "normal",
+      "dominant": "wind",
+      "pool": ["fire", "water", "earth", "wind", "lightning"],
+      "hybrids": true,
+      "bossId": null
+    },
+    {
+      "id": 22,
+      "chapter": 3,
+      "index": 2,
+      "type": "normal",
+      "dominant": "water",
+      "pool": ["fire", "water", "earth", "wind", "lightning"],
+      "hybrids": true,
+      "bossId": null
+    },
+    {
+      "id": 23,
+      "chapter": 3,
+      "index": 3,
+      "type": "normal",
+      "dominant": "fire",
+      "pool": ["fire", "water", "earth", "wind", "lightning"],
+      "hybrids": true,
+      "bossId": null
+    },
+    {
+      "id": 24,
+      "chapter": 3,
+      "index": 4,
+      "type": "mini",
+      "dominant": "earth",
+      "pool": ["fire", "water", "earth", "wind", "lightning"],
+      "hybrids": true,
+      "bossId": "boss_elem_lord"
+    },
+    {
+      "id": 25,
+      "chapter": 3,
+      "index": 5,
+      "type": "normal",
+      "dominant": "lightning",
+      "pool": ["fire", "water", "earth", "wind", "lightning"],
+      "hybrids": true,
+      "bossId": null
+    },
+    {
+      "id": 26,
+      "chapter": 3,
+      "index": 6,
+      "type": "normal",
+      "dominant": "water",
+      "pool": ["fire", "water", "earth", "wind", "lightning"],
+      "hybrids": true,
+      "bossId": null
+    },
+    {
+      "id": 27,
+      "chapter": 3,
+      "index": 7,
+      "type": "normal",
+      "dominant": "fire",
+      "pool": ["fire", "water", "earth", "wind", "lightning"],
+      "hybrids": true,
+      "bossId": null
+    },
+    {
+      "id": 28,
+      "chapter": 3,
+      "index": 8,
+      "type": "mini",
+      "dominant": "earth",
+      "pool": ["fire", "water", "earth", "wind", "lightning"],
+      "hybrids": true,
+      "bossId": "boss_elem_lord"
+    },
+    {
+      "id": 29,
+      "chapter": 3,
+      "index": 9,
+      "type": "normal",
+      "dominant": "lightning",
+      "pool": ["fire", "water", "earth", "wind", "lightning"],
+      "hybrids": true,
+      "bossId": null
+    },
+    {
+      "id": 30,
+      "chapter": 3,
+      "index": 10,
+      "type": "boss",
+      "dominant": "water",
+      "pool": ["fire", "water", "earth", "wind", "lightning"],
+      "hybrids": true,
+      "bossId": "boss_elem_lord"
+    }
+  ],
+  "bosses": [
+    {
+      "id": "boss_fire_dragon",
+      "chapter": 1,
+      "element": "fire",
+      "sprite": "boss_dragon",
+      "palettes": ["boss_dragon_1", "boss_dragon_2", "boss_dragon_3"],
+      "ability": {
+        "type": "aura_burn",
+        "intervalSec": 5,
+        "burnSec": 3,
+        "burnPctAtk": 0.15
+      },
+      "phase2": "Phase 2: the burn aura pulses faster"
+    },
+    {
+      "id": "boss_earth_golem",
+      "chapter": 2,
+      "element": "earth",
+      "sprite": "boss_golem",
+      "palettes": ["boss_golem_1", "boss_golem_2", "boss_golem_3"],
+      "ability": {
+        "type": "shield",
+        "intervalSec": 10,
+        "shieldPct": 0.15
+      },
+      "phase2": "Phase 2: renews its shield faster"
+    },
+    {
+      "id": "boss_elem_lord",
+      "chapter": 3,
+      "element": "fire",
+      "sprite": "boss_lord",
+      "palettes": ["boss_lord_1", "boss_lord_2", "boss_lord_3"],
+      "ability": {
+        "type": "rotate",
+        "intervalSec": 8,
+        "cycle": ["fire", "wind", "earth", "water"]
+      },
+      "phase2": "Phase 2: changes element much faster"
+    }
+  ],
+  "hardPhase2": {
+    "hpPct": 0.5,
+    "atkMult": 1.2
+  },
+  "bossPhase2": {
+    "medium": {
+      "hpPct": 0.45,
+      "atkMult": 1.1,
+      "abilitySpeed": 0.8
+    },
+    "hard": {
+      "hpPct": 0.5,
+      "atkMult": 1.2,
+      "abilitySpeed": 0.7
+    },
+    "endless": {
+      "hpPct": 0.5,
+      "atkMult": 1.2,
+      "abilitySpeed": 0.7
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "currency": "USD",
+  "products": [
+    {
+      "id": "gems_s",
+      "price": 0.99,
+      "type": "consumable",
+      "grants": {
+        "gems": 100
+      }
+    },
+    {
+      "id": "starter",
+      "price": 1.99,
+      "type": "once",
+      "grants": {
+        "gems": 200,
+        "gold": 4000,
+        "essenceChoice": 25,
+        "unlockCells": 1
+      },
+      "repeatBonus": {
+        "gold": 800
+      }
+    },
+    {
+      "id": "piggy",
+      "price": 4.99,
+      "type": "consumable",
+      "grants": {
+        "piggy": true
+      },
+      "needs": {
+        "piggyMin": 300
+      }
+    },
+    {
+      "id": "card30",
+      "price": 4.99,
+      "type": "stackable",
+      "grants": {
+        "gems": 60
+      },
+      "daily": {
+        "gems": 30,
+        "gold": 200,
+        "essenceChoice": 3
+      },
+      "days": 30,
+      "maxDays": 60
+    },
+    {
+      "id": "vip",
+      "price": 9.99,
+      "type": "once",
+      "grants": {
+        "vip": true
+      }
+    },
+    {
+      "id": "pass",
+      "price": 9.99,
+      "type": "once",
+      "grants": {
+        "pass": true
+      }
+    },
+    {
+      "id": "mastery",
+      "price": 19.99,
+      "type": "consumable",
+      "pickElement": true,
+      "grants": {
+        "gold": 30000,
+        "essenceOfElement": 120,
+        "skinOfElement": true,
+        "gems": 300
+      }
+    },
+    {
+      "id": "whale_max",
+      "price": 99.99,
+      "type": "consumable",
+      "grants": {
+        "gems": 11000,
+        "gold": 90000,
+        "essenceChoice": 320
+      }
+    }
+  ],
+  "pass": {
+    "milestones": 30,
+    "free": {
+      "every": 5,
+      "gems": 25
+    },
+    "premium": {
+      "gems": 30,
+      "essenceChoice": 2,
+      "gold": 330,
+      "lastBonusGold": 100,
+      "skinChoiceAt": 30
+    }
+  }
+}

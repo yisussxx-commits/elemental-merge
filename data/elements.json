@@ -1,0 +1,64 @@
+{
+  "counter": {
+    "beat": 1.5,
+    "beaten": 0.67,
+    "cycle": ["fire", "wind", "earth", "water"]
+  },
+  "elements": [
+    {
+      "id": "fire",
+      "beats": "wind",
+      "beatenBy": "water",
+      "color": "#ff6a1a",
+      "palette": "fire",
+      "crModel": {
+        "c0": 0.3,
+        "c1": 0
+      }
+    },
+    {
+      "id": "water",
+      "beats": "fire",
+      "beatenBy": "earth",
+      "color": "#3aa0ff",
+      "palette": "water",
+      "crModel": {
+        "c0": 0.5,
+        "c1": 0
+      }
+    },
+    {
+      "id": "earth",
+      "beats": "water",
+      "beatenBy": "wind",
+      "color": "#c99a58",
+      "palette": "earth",
+      "crModel": {
+        "c0": 0.12,
+        "c1": 0
+      }
+    },
+    {
+      "id": "wind",
+      "beats": "earth",
+      "beatenBy": "fire",
+      "color": "#2fd6b4",
+      "palette": "wind",
+      "crModel": {
+        "c0": 0,
+        "c1": 0.3
+      }
+    },
+    {
+      "id": "lightning",
+      "beats": null,
+      "beatenBy": null,
+      "color": "#b46bff",
+      "palette": "lightning",
+      "crModel": {
+        "dpsMult": 1.2
+      },
+      "neutral": true
+    }
+  ]
+}

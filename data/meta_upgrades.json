@@ -1,0 +1,85 @@
+{
+  "maxLevel": 10,
+  "bonusPerLevel": 0.05,
+  "milestoneLevels": [3, 7, 10],
+  "goldBase": 100,
+  "goldGrowth": 1.55,
+  "essenceBase": 2,
+  "essenceGrowth": 1.45,
+  "gold": [100, 155, 240, 370, 575, 890, 1390, 2150, 3330, 5160],
+  "essence": [2, 3, 4, 6, 9, 13, 19, 27, 39, 57],
+  "mult": [1.05, 1.1, 1.18, 1.24, 1.29, 1.34, 1.44, 1.5, 1.55, 1.68],
+  "hybridRule": "average",
+  "elements": [
+    {
+      "element": "fire",
+      "milestones": [
+        {
+          "level": 3
+        },
+        {
+          "level": 7
+        },
+        {
+          "level": 10
+        }
+      ]
+    },
+    {
+      "element": "water",
+      "milestones": [
+        {
+          "level": 3
+        },
+        {
+          "level": 7
+        },
+        {
+          "level": 10
+        }
+      ]
+    },
+    {
+      "element": "earth",
+      "milestones": [
+        {
+          "level": 3
+        },
+        {
+          "level": 7
+        },
+        {
+          "level": 10
+        }
+      ]
+    },
+    {
+      "element": "wind",
+      "milestones": [
+        {
+          "level": 3
+        },
+        {
+          "level": 7
+        },
+        {
+          "level": 10
+        }
+      ]
+    },
+    {
+      "element": "lightning",
+      "milestones": [
+        {
+          "level": 3
+        },
+        {
+          "level": 7
+        },
+        {
+          "level": 10
+        }
+      ]
+    }
+  ]
+}

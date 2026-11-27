@@ -1,0 +1,26 @@
+{
+  "name": "elemental-merge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Elemental Merge - HTML5 + Capacitor 6 (Pure IAP, no ad SDK)",
+  "scripts": {
+    "gen:data": "node scripts/gen-data.mjs",
+    "sim": "node scripts/sim.mjs",
+    "sprites": "node scripts/sprite-sheet.mjs",
+    "sync:web": "node scripts/sync-web.mjs",
+    "serve": "node scripts/serve.mjs",
+    "cap:add": "npx cap add android",
+    "cap:sync": "npm run sync:web && npx cap sync android",
+    "apk:debug": "bash scripts/build-apk.sh"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.4",
+    "@capacitor/app": "^6.0.3",
+    "@capacitor/cli": "^6.2.4",
+    "@capacitor/core": "^6.2.4"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^25.19.0"
+  }
+}

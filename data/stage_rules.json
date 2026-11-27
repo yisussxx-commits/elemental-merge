@@ -1,0 +1,315 @@
+{
+  "tierMult": 2.2,
+  "crPerTier1": 36,
+  "mergeEfficiency": 1.08,
+  "difficulty": {
+    "easy": {
+      "R": 0.7,
+      "goldMult": 1,
+      "essencePerClear": 1,
+      "mExp": {
+        "base": 1,
+        "perStage": 0.005555555555555556
+      },
+      "unlock": null
+    },
+    "medium": {
+      "R": 0.92,
+      "goldMult": 2,
+      "essencePerClear": 2,
+      "mExp": {
+        "base": 1.175,
+        "perStage": 0.005
+      },
+      "unlock": "easy"
+    },
+    "hard": {
+      "R": 1.05,
+      "goldMult": 4,
+      "essencePerClear": 3,
+      "mExp": {
+        "base": 1.325,
+        "perStage": 0.00417
+      },
+      "unlock": "medium"
+    }
+  },
+  "tutorialR": 0.5,
+  "tutorialStages": 2,
+  "omega": {
+    "normal": 1,
+    "mini": 1.08,
+    "boss": 1.15
+  },
+  "bossShare": 0.45,
+  "miniBossShare": 0.3,
+  "bossHpDpsRatio": 14,
+  "bossAs": 0.8,
+  "xuGrowth": 0.02,
+  "xuRoundTo": 5,
+  "templates": {
+    "normal": {
+      "waveTypes": ["normal", "normal", "normal"],
+      "xu": [60, 45, 45],
+      "cum": [60, 105, 150]
+    },
+    "mini": {
+      "waveTypes": ["normal", "normal", "mini"],
+      "xu": [60, 45, 60],
+      "cum": [60, 105, 165]
+    },
+    "boss": {
+      "waveTypes": ["normal", "normal", "normal", "normal", "boss"],
+      "xu": [60, 40, 40, 40, 60],
+      "cum": [60, 100, 140, 180, 240]
+    },
+    "tutorial1": {
+      "waveTypes": ["normal", "normal"],
+      "xu": [30, 30],
+      "cum": [30, 60]
+    }
+  },
+  "board": {
+    "cols": 4,
+    "rows": 3,
+    "startOpen": 6,
+    "openOrder": [0, 1, 2, 3, 5, 6, 4, 7, 9, 10, 8, 11],
+    "unlockEveryEasyStages": 5,
+    "buyCost": 10,
+    "sellRefund": 0.5,
+    "sellRefundWave1": 1,
+    "extraCellGems": [80, 120, 200, 300, 450, 650]
+  },
+  "battle": {
+    "prepSeconds": 25,
+    "waveSeconds": 40,
+    "tickRate": 30
+  },
+  "caps": {
+    "dmgReduction": 0.4,
+    "slow": 0.4,
+    "bossSlow": 0.3,
+    "stunImmuneSec": 3,
+    "healPctPerSec": 0.08,
+    "attackSpeedMax": 2.5,
+    "healReduction": 0.4
+  },
+  "rewards": {
+    "goldBase": 80,
+    "goldPerStage": 5,
+    "replayGoldPct": 0.35,
+    "firstClearEssenceMult": 2,
+    "bossFirstClearGems": 50,
+    "vipGoldBonus": 0.2,
+    "piggyGemsPerWin": 3,
+    "piggyCap": 600,
+    "reinforceGems": 60,
+    "reinforceTier": 3,
+    "passFirstClearsPerMilestone": 3
+  },
+  "endless": {
+    "unlockAfter": "easy_chapter1",
+    "baseCR": 300,
+    "growth": 1.07,
+    "bossEvery": 10,
+    "bossMult": 1.2,
+    "xuStart": 60,
+    "xuPerWave": 45,
+    "star": {
+      "max": 5,
+      "bonusPerStar": 0.12,
+      "costs": [40, 60, 85, 120, 170]
+    },
+    "directBuy": {
+      "premium": 1.5,
+      "unlockWave": {
+        "2": 5,
+        "3": 12,
+        "4": 20
+      }
+    },
+    "daily": {
+      "rush": {
+        "waves": [10, 20, 40],
+        "xu": [900, 700, 700],
+        "rewards": [
+          {
+            "gold": 300
+          },
+          {
+            "gold": 400,
+            "gems": 10
+          },
+          {
+            "gold": 600,
+            "gems": 30,
+            "essenceChoice": 2
+          }
+        ]
+      },
+      "waves": 15,
+      "waveScale": 3,
+      "xuBonus": 40,
+      "stars": [5, 12, 15],
+      "pairs": [
+        ["fire", "water"],
+        ["fire", "earth"],
+        ["fire", "wind"],
+        ["fire", "lightning"],
+        ["water", "earth"],
+        ["water", "wind"],
+        ["water", "lightning"],
+        ["earth", "wind"],
+        ["earth", "lightning"],
+        ["wind", "lightning"]
+      ],
+      "rewards": [
+        {
+          "gold": 300
+        },
+        {
+          "gold": 300,
+          "gems": 10,
+          "essenceChoice": 1
+        },
+        {
+          "gold": 400,
+          "gems": 20,
+          "essenceChoice": 2
+        }
+      ]
+    },
+    "anomalyEvery": 5,
+    "anomalies": [
+      {
+        "id": "windfall",
+        "xu": 60,
+        "mods": []
+      },
+      {
+        "id": "surge_fire",
+        "mods": [
+          {
+            "who": "both",
+            "el": "fire",
+            "atk": 1.25
+          }
+        ]
+      },
+      {
+        "id": "storm",
+        "mods": [
+          {
+            "who": "both",
+            "el": "all",
+            "as": 1.15
+          }
+        ]
+      },
+      {
+        "id": "surge_water",
+        "mods": [
+          {
+            "who": "both",
+            "el": "water",
+            "hp": 1.3
+          }
+        ]
+      },
+      {
+        "id": "brittle",
+        "mods": [
+          {
+            "who": "enemy",
+            "el": "all",
+            "hp": 0.85
+          }
+        ]
+      },
+      {
+        "id": "surge_earth",
+        "mods": [
+          {
+            "who": "both",
+            "el": "earth",
+            "hp": 1.3
+          }
+        ]
+      },
+      {
+        "id": "ironfog",
+        "mods": [
+          {
+            "who": "both",
+            "el": "all",
+            "atk": 0.8,
+            "hp": 1.25
+          }
+        ]
+      },
+      {
+        "id": "surge_wind",
+        "mods": [
+          {
+            "who": "both",
+            "el": "wind",
+            "as": 1.2
+          }
+        ]
+      },
+      {
+        "id": "surge_lightning",
+        "mods": [
+          {
+            "who": "both",
+            "el": "lightning",
+            "atk": 1.25
+          }
+        ]
+      }
+    ],
+    "goldPerWave": 8,
+    "fullRewardRunsPerDay": 3,
+    "extraRunPct": 0.1,
+    "milestoneEvery": 5,
+    "milestoneMax": 100,
+    "milestone5": {
+      "gems": 10,
+      "essenceChoice": 1
+    },
+    "milestone10": {
+      "gems": 20,
+      "essenceChoice": 1
+    },
+    "recordMilestones": [
+      {
+        "wave": 15,
+        "gems": 30
+      },
+      {
+        "wave": 25,
+        "gems": 50,
+        "essenceChoice": 5,
+        "boardTheme": "storm"
+      },
+      {
+        "wave": 40,
+        "gems": 80,
+        "essenceChoice": 8
+      },
+      {
+        "wave": 60,
+        "gems": 120,
+        "essenceChoice": 12
+      }
+    ]
+  },
+  "speed": {
+    "free": 1,
+    "freeAfterEasyCh1": 1.5,
+    "vip": [2, 3]
+  },
+  "tutorial": {
+    "stage1Open": 6
+  }
+}

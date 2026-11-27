@@ -1,0 +1,110 @@
+{
+  "paletteSlots": ["transparent", "outline", "body1", "body2", "body3", "body4", "sec1", "sec2", "sec3", "acc1", "acc2", "eyeWhite", "pupil", "fx1", "fx2", "sparkle"],
+  "palettes": {
+    "fire": ["#00000000", "#3b0a0a", "#a3120c", "#e0300f", "#ff6a1a", "#ffb02e", "#6a1408", "#b32414", "#ff8a3c", "#ffd23f", "#fff2a0", "#ffffff", "#2a0808", "#ff9d00", "#ff4d2e", "#fffdf0"],
+    "water": ["#00000000", "#06183d", "#1238a8", "#2a76ee", "#4fbcff", "#b4f0ff", "#0b2c7a", "#1e5fcf", "#46a8f0", "#6ff5ff", "#e8ffff", "#ffffff", "#081433", "#3ad0ff", "#8a7dff", "#ffffff"],
+    "earth": ["#00000000", "#2a190a", "#6b4423", "#9b6a35", "#c99a58", "#ecc98a", "#4a3b2e", "#7b6b5a", "#a79684", "#1fbf6b", "#b8ffd2", "#ffffff", "#2a190a", "#ffd54a", "#ff9a3c", "#fff6d6"],
+    "wind": ["#00000000", "#07332e", "#0f8f7a", "#22cfae", "#6dfbd4", "#d4fff0", "#0b6a5c", "#1aa890", "#52e0c4", "#ffe95a", "#fffbc8", "#ffffff", "#07332e", "#b6ffe9", "#7cc8ff", "#ffffff"],
+    "lightning": ["#00000000", "#14083a", "#4a1fa8", "#7a3cf0", "#b06bff", "#e2c8ff", "#2a1470", "#5e34c8", "#9a74ff", "#ffe95a", "#fffbc8", "#ffffff", "#14083a", "#ffd23f", "#6fd6ff", "#ffffff"],
+    "hybrid_plasma": ["#00000000", "#2a0a2a", "#6a1a6a", "#b02a8a", "#ff4a7a", "#ffa060", "#3a1a5a", "#7a3ad0", "#b08aff", "#ffe040", "#fff7a0", "#ffffff", "#2a0a2a", "#ff9d00", "#ffd23f", "#ffffff"],
+    "hybrid_tesla": ["#00000000", "#08143a", "#1a3aa8", "#3a7aff", "#6fd6ff", "#d0f8ff", "#2a1a7a", "#6a4ae0", "#a88aff", "#ffe95a", "#fffbc8", "#ffffff", "#08143a", "#8af0ff", "#ffd23f", "#ffffff"],
+    "hybrid_magnet": ["#00000000", "#241408", "#5a3a1f", "#8a5f32", "#b88a4e", "#dcb27a", "#2a1a6a", "#5a3ad0", "#9a7aff", "#ffe95a", "#fffbc8", "#ffffff", "#241408", "#ffd23f", "#b06bff", "#fff6d6"],
+    "hybrid_tempest": ["#00000000", "#07262e", "#0f7a8f", "#22b4cf", "#6de0fb", "#d4f8ff", "#3a1a8a", "#7a4ae0", "#b08aff", "#ffe95a", "#fffbc8", "#ffffff", "#07262e", "#b6f0ff", "#ffd23f", "#ffffff"],
+    "hybrid_wood": ["#00000000", "#2a190a", "#5c3a1c", "#8a5a2c", "#b8803e", "#e0aa66", "#1f6b2a", "#34b043", "#6fe05a", "#b4ff3a", "#e6ffa0", "#ffffff", "#2a190a", "#ffd54a", "#7cff7c", "#fff6d6"],
+    "hybrid_ice": ["#00000000", "#0c1c4a", "#3a7bd8", "#7fc4ff", "#c2efff", "#f4ffff", "#2a56b0", "#5aa0f0", "#a0dcff", "#b388ff", "#e8dcff", "#ffffff", "#0c1c4a", "#8af0ff", "#d6c4ff", "#ffffff"],
+    "hybrid_lava": ["#00000000", "#1a0a0a", "#3a2a2a", "#5a3f3a", "#7d5a50", "#a07a6a", "#c01c0c", "#ff4a14", "#ffa028", "#ffe040", "#fff7a0", "#ffffff", "#1a0a0a", "#ff9d00", "#ff4d2e", "#fffdf0"],
+    "hybrid_steam": ["#00000000", "#2a1410", "#7a8aa8", "#aab8d0", "#d4e0f0", "#f4f8ff", "#8a3a10", "#d0601a", "#ff9a3c", "#ffd23f", "#fff2a0", "#ffffff", "#2a1410", "#ffb300", "#ff6a1a", "#ffffff"],
+    "hybrid_sand": ["#00000000", "#2a1d0a", "#7a5a1e", "#b8902e", "#e0c05a", "#f8e8a0", "#4a6a3a", "#7aa05a", "#a8d080", "#2ad0b0", "#b8fff0", "#ffffff", "#2a1d0a", "#fff2a0", "#6dfbd4", "#ffffff"],
+    "hybrid_firestorm": ["#00000000", "#3b0a0a", "#c8300a", "#ff6a1a", "#ffa82e", "#ffe27a", "#0b6a5c", "#1aa890", "#6dfbd4", "#ffffff", "#fff7c0", "#ffffff", "#3b0a0a", "#ffb300", "#7cffe0", "#ffffff"],
+    "enemy": ["#00000000", "#1a0630", "#5b1a8c", "#8e34c9", "#bb5cf0", "#e2a4ff", "#3a1a5e", "#6a3a9a", "#9a6ac8", "#ff3b5c", "#ffb0c0", "#ffffff", "#330010", "#ff2e63", "#ffd1e0", "#ffffff"],
+    "enemy_imp": ["#00000000", "#2a0a06", "#7a1a0a", "#c8300f", "#ff5a1a", "#ffa03a", "#3a1a12", "#6a2a1a", "#a0502a", "#ffe040", "#fff7a0", "#ffffff", "#1a0600", "#ff9d00", "#ff4d2e", "#fffdf0"],
+    "enemy_striker": ["#00000000", "#06040f", "#1a1030", "#2e2058", "#4a3a8a", "#7a68c0", "#0e0a20", "#3a3a5a", "#9aa0c8", "#ff2ec8", "#ffb0ee", "#ffffff", "#1a0020", "#c04aff", "#ff4de0", "#ffffff"],
+    "enemy_warder": ["#00000000", "#1a1408", "#5a4a1a", "#9a8030", "#d6b448", "#fbe48a", "#3a3a46", "#6a6e82", "#aab0c8", "#4ac8ff", "#c8f0ff", "#ffffff", "#1a1408", "#ffe27a", "#7cd6ff", "#fffbe0"],
+    "enemy_hexer": ["#00000000", "#061a30", "#1a4a8a", "#3a82d0", "#7acaff", "#d6f4ff", "#0e2c5a", "#2a5ea8", "#a8dcff", "#e0b0ff", "#f4e0ff", "#ffffff", "#061a30", "#8af0ff", "#c8a0ff", "#ffffff"],
+    "enemy_spitter": ["#00000000", "#0a1a06", "#2a5a10", "#4a9a1a", "#8ad02a", "#d0f870", "#1e3a0e", "#5a7a1e", "#a0c040", "#c04aff", "#ecc0ff", "#ffffff", "#0a1a06", "#b8ff3a", "#7cff4a", "#f4ffd0"],
+    "enemy_brute": ["#00000000", "#240606", "#6a1010", "#b01e1a", "#e84a2a", "#ff9a5a", "#3a2010", "#7a4a28", "#c08a58", "#ffd23f", "#fff2a0", "#ffffff", "#240606", "#ff7a1a", "#ff3b1a", "#ffe0c0"],
+    "boss_dragon_1": ["#00000000", "#2a0606", "#8a0d0d", "#d42a10", "#ff6a1a", "#ffb02e", "#6a5a4a", "#b8a58a", "#f0e2c4", "#ffd23f", "#fff2a0", "#ffffff", "#2a0808", "#ff9d00", "#ff4d2e", "#fffdf0"],
+    "boss_golem_1": ["#00000000", "#1f1409", "#5a3a1f", "#8a5f32", "#b88a4e", "#dcb27a", "#4a3b2e", "#7b6b5a", "#a79684", "#ff8a1f", "#ffe08a", "#ffffff", "#2a190a", "#ffd54a", "#ff6a1a", "#fff6d6"],
+    "boss_lord_1": ["#00000000", "#150a30", "#3a2a7a", "#6a4ad0", "#a58aff", "#e4dcff", "#8a7a5a", "#d8c28a", "#fff0b8", "#ff3b2e", "#ff9a6a", "#ffffff", "#150a30", "#3aa8ff", "#3affc8", "#ffffff"],
+    "boss_dragon_2": ["#00000000", "#2a1d06", "#8a5c0d", "#d4a610", "#fffb1a", "#caff2e", "#666a4a", "#aeb88a", "#e2f0c4", "#b2ff3f", "#d0ffa0", "#ffffff", "#2a0808", "#c0ff00", "#ffd12e", "#fffdf0"],
+    "boss_dragon_3": ["#00000000", "#25021b", "#7b0057", "#bb006a", "#e60051", "#f70013", "#5a3a40", "#a86068", "#e97c7e", "#ff1606", "#ff7155", "#ffffff", "#2a0808", "#d10012", "#f70088", "#fffdf0"],
+    "boss_golem_2": ["#00000000", "#1c1f09", "#555a1f", "#7d8a32", "#a3b84e", "#c8dc7a", "#474a2e", "#767b5a", "#a2a784", "#e6ff1f", "#d4ff8a", "#ffffff", "#2a190a", "#b6ff4a", "#fffb1a", "#fff6d6"],
+    "boss_golem_3": ["#00000000", "#1b060a", "#4f1523", "#782232", "#a33443", "#dd3c51", "#3f232a", "#68474d", "#93626b", "#eb0034", "#ff4a43", "#ffffff", "#2a190a", "#ff1f0f", "#e60051", "#fff6d6"],
+    "boss_lord_2": ["#00000000", "#2d0a30", "#6d2a7a", "#bf4ad0", "#ef8aff", "#fadcff", "#7c8a5a", "#bdd88a", "#e1ffb8", "#ffbf2e", "#fff86a", "#ffffff", "#150a30", "#493aff", "#3ab9ff", "#ffffff"],
+    "boss_lord_3": ["#00000000", "#05142a", "#1c436b", "#226dc5", "#439bff", "#86bfff", "#754647", "#d3524f", "#ff7669", "#f7009d", "#ff297a", "#ffffff", "#150a30", "#02ffbe", "#02ff07", "#ffffff"],
+    "crystal_fire": ["#00000000", "#450645", "#bd00b5", "#ff03d7", "#ff30b7", "#ff468c", "#7b006c", "#d204be", "#ff55bb", "#ff587f", "#ffc1ca", "#ffffff", "#2a0808", "#ff146f", "#ff46e4", "#fffdf0"],
+    "crystal_water": ["#00000000", "#2b0248", "#8507c5", "#a037fd", "#9b70ff", "#e3e0ff", "#5a038f", "#8d17ed", "#9058fd", "#9495ff", "#f0f1ff", "#ffffff", "#081433", "#7359ff", "#ffa3fd", "#ffffff"],
+    "crystal_earth": ["#00000000", "#02352b", "#12836c", "#1dbea6", "#49e7da", "#8afffc", "#29554c", "#568a82", "#85b5ae", "#bc00e9", "#f0ceff", "#ffffff", "#2a190a", "#5aeeff", "#4cffde", "#fff6d6"],
+    "crystal_wind": ["#00000000", "#0b033c", "#1102a8", "#2317ee", "#8689ff", "#f0f1ff", "#0e027d", "#1c0dc5", "#625af0", "#76ff86", "#ecfff0", "#ffffff", "#07332e", "#d9dbff", "#de9aff", "#ffffff"],
+    "crystal_lightning": ["#00000000", "#450335", "#c8138f", "#ff4bc1", "#ff8fcb", "#fff0f8", "#850c68", "#dd39ae", "#ff99e3", "#8eff7d", "#f1fff0", "#ffffff", "#14083a", "#84ff5f", "#b294ff", "#ffffff"]
+  },
+  "skins": [
+    {
+      "id": "default",
+      "free": true
+    },
+    {
+      "id": "crystal",
+      "priceGems": 700,
+      "perElement": true,
+      "palettes": {
+        "fire": "crystal_fire",
+        "water": "crystal_water",
+        "earth": "crystal_earth",
+        "wind": "crystal_wind",
+        "lightning": "crystal_lightning"
+      }
+    }
+  ],
+  "board": {
+    "default": {
+      "a": "#2b3a67",
+      "b": "#26335c",
+      "line": "#4a5b94"
+    },
+    "crystal": {
+      "a": "#3a2a67",
+      "b": "#32245c",
+      "line": "#7a5bd4"
+    },
+    "storm": {
+      "a": "#23304f",
+      "b": "#1c2742",
+      "line": "#ffe95a",
+      "glow": "#b46bff"
+    },
+    "ember": {
+      "a": "#4a2a2a",
+      "b": "#3c2222",
+      "line": "#ff8a3c",
+      "glow": "#ff6a1a"
+    }
+  },
+  "boardThemes": [
+    {
+      "id": "default",
+      "unlock": null
+    },
+    {
+      "id": "crystal",
+      "unlock": {
+        "type": "skin",
+        "skin": "crystal"
+      }
+    },
+    {
+      "id": "storm",
+      "unlock": {
+        "type": "endlessBest",
+        "value": 25
+      }
+    },
+    {
+      "id": "ember",
+      "unlock": {
+        "type": "dailyStars",
+        "value": 15
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+node_modules/
+build/
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/capacitor-cordova-android-plugins/build/
+www/data/
+*.apk
+*.log
+
+# Khóa ký: TUYỆT ĐỐI không đưa lên git
+keystore.properties
+android/keystore.properties
+*.jks
+*.keystore
+upload-keystore*
+*.aab
