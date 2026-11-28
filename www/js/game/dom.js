@@ -32,6 +32,34 @@ export function fmtTime(ms) {
 /** nhãn "icon + số" */
 export const chip = (ic, text, cls = '') => h('span', { class: `chip ${cls}` }, icon(ic, 18), h('b', null, text));
 
+// ---------- màn chờ ----------
+let busyEl = null, busyN = 0;
+/** Lớp phủ "đang xử lý" (nằm dưới modal). delay: chỉ hiện nếu việc kéo dài hơn delay ms. Trả về hàm tắt. */
+export function showBusy(msg, delay = 300) {
+  let shown = false, done = false;
+  const tm = setTimeout(() => {
+    if (done) return;
+    shown = true; busyN++;
+    if (!busyEl) { busyEl = h('div', { id: 'busy' }, h('div', { class: 'spinner' }), h('div', { class: 'busy-msg' })); document.getElementById('app').append(busyEl); }
+    busyEl.querySelector('.busy-msg').textContent = msg;
+    busyEl.classList.add('on');
+  }, delay);
+  return () => {
+    if (done) return; done = true; clearTimeout(tm);
+    if (shown && --busyN <= 0) { busyN = 0; busyEl?.classList.remove('on'); }
+  };
+}
+let curtainEl = null, curtainTimer = null, tipIdx = 0;
+/** Màn chuyển cảnh Home <-> trận: phủ kín ngay, rồi mờ dần sau minMs (không chặn logic, chạy đồng bộ) */
+export function curtain(label, minMs = 450) {
+  if (!curtainEl) { curtainEl = h('div', { id: 'curtain' }, h('div', { class: 'spinner' }), h('div', { class: 'curtain-title' }), h('div', { class: 'curtain-tip' })); document.getElementById('app').append(curtainEl); }
+  curtainEl.querySelector('.curtain-title').textContent = label;
+  curtainEl.querySelector('.curtain-tip').textContent = t(`loading.tip_${tipIdx++ % 6}`);
+  curtainEl.classList.remove('fade'); curtainEl.classList.add('on');
+  clearTimeout(curtainTimer);
+  curtainTimer = setTimeout(() => { curtainEl.classList.add('fade'); curtainTimer = setTimeout(() => curtainEl.classList.remove('on', 'fade'), 300); }, minMs);
+}
+
 // ---------- toast ----------
 let toastTimer = null;
 export function toast(msg, kind = '') {

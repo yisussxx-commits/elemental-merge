@@ -1,5 +1,5 @@
 // Thành phần UI dùng chung: sprite DOM, hộp thoại thưởng, ưu đãi (popup IAP), hộp thanh toán giả lập, chọn hệ.
-import { h, openModal, msgBox, grantChips, fmtTime, toast, chip, fmtFull } from './dom.js';
+import { h, openModal, msgBox, grantChips, fmtTime, toast, chip, fmtFull, showBusy } from './dom.js';
 import { icon } from './icons.js';
 import { frameCanvas } from './sprites.js';
 import { sfx } from './audio.js';
@@ -106,7 +106,9 @@ export async function purchaseFlow(id, { force = false } = {}) {
     element = await pickElement(p.name, t('ui.pick_an_element_to_get'));
     if (!element) return false;
   }
-  const r = await IAPm.buy(id, { element, force });
+  const doneBusy = showBusy(t('loading.processing'), 300);
+  let r;
+  try { r = await IAPm.buy(id, { element, force }); } finally { doneBusy(); }
   if (!r.ok) { if (r.reason !== t('common.cancelled')) toast(r.reason); return false; }
   sfx('buyIap');
   const body = [...r.items];

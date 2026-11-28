@@ -15,7 +15,7 @@ android {
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
-        versionName "0.5.2"   // versionCode phải TĂNG ở mỗi lần tải lên Play Console
+        versionName "0.5.3"   // versionCode phải TĂNG ở mỗi lần tải lên Play Console
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.

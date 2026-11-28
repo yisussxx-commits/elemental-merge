@@ -1,5 +1,5 @@
 // Ứng dụng: khởi tạo, chuyển màn, luồng kết quả ải/Endless, tạm dừng, cài đặt, điểm danh, popup ưu đãi.
-import { h, $, openModal, msgBox, toast, chip, grantChips, modalOpen, closeAllModals, closeTopModal, fmtFull } from './dom.js';
+import { h, $, openModal, msgBox, toast, chip, grantChips, modalOpen, closeAllModals, closeTopModal, fmtFull, curtain } from './dom.js';
 import { icon } from './icons.js';
 import * as Audio from './audio.js';
 import * as ST from './state.js';
@@ -16,7 +16,7 @@ import { t } from './i18n.js';
 import * as OR from './orient.js';
 
 // DEBUG được main.js gán từ build-flags.json trước khi tạo App; mặc định false (fail-closed).
-export const CONFIG = { DEBUG: false, VERSION: '0.5.2' };
+export const CONFIG = { DEBUG: false, VERSION: '0.5.3' };
 
 export class App {
   constructor(db) { this.db = db; }
@@ -90,23 +90,28 @@ export class App {
 
   // ---------- chuyển màn ----------
   startStage(diff, n) {
+    curtain(t('loading.stage', { n }));
     this.home.hide();
     this.battle.start({ mode: 'stage', stageNo: n, diff });
   }
   startEndless() {
+    if (!this.soak?.active) curtain(t('common.endless'));
     this.home.hide();
     this.battle.start({ mode: 'endless', stageNo: 1, diff: 'medium' });
   }
   startDaily() {
+    curtain(t('daily.title'));
     this.home.hide();
     this.battle.start({ mode: 'endless', stageNo: 1, diff: 'medium', daily: ST.todayDaily() });
   }
   startRush() {
+    curtain(t('rush.title'));
     this.home.hide();
     const R = ST.rushCfg();
     this.battle.start({ mode: 'endless', stageNo: 1, diff: 'medium', rush: { waves: R.waves, xu: R.xu } });
   }
   backHome(tab) {
+    if (this.battle.active && !this.soak?.active) curtain(t('loading.back'), 300);
     this.battle.stop();
     closeAllModals();
     this.home.show(tab || 'campaign');
