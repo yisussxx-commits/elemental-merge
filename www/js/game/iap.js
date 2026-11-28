@@ -5,16 +5,32 @@ import { S, persist, grant, now, dayKey } from './state.js';
 import * as PM from './popups.js';
 import { t } from './i18n.js';
 import { FLAGS } from './buildflags.js';
+import * as BL from './billing.js';
 
 let DB = null;
 export const IAP = {
   provider: 'mock',            // chỉ dùng khi FLAGS.debug; bản release chưa có Play Billing => không bán được (xem buy())
   instant: false,               // Debug: bỏ qua hộp thoại xác nhận giả lập
+  onRestored: null,             // UI gán: thông báo quà của giao dịch khôi phục
   confirm: async () => true,    // UI gán hàm hiển thị hộp thoại giả lập
 };
-export function init(db) { DB = db; }
+export function init(db) {
+  DB = db;
+  if (FLAGS.debug) return;   // debug dùng mock; release dùng Google Play Billing
+  BL.init(Object.keys(db.products), {
+    grant: (id, opt) => {
+      const p = DB.products[id];
+      if (!p) return null;
+      if (p.type === 'once' && PM.productOwned(id)) return null;   // đã có quà (vd. mất token) => chỉ acknowledge
+      return applyGrants(id, opt);
+    },
+    isConsumable: (id) => DB.products[id]?.type !== 'once',
+    notify: (id, res) => { if (res && IAP.onRestored) IAP.onRestored(DB.products[id], res); },
+  });
+}
 
-export const price = (p) => `$${p.price.toFixed(2)}`;
+/** Giá hiển thị: ở release lấy giá địa phương từ Google Play, nếu chưa nạp thì dùng giá USD trong data */
+export const price = (p) => (!FLAGS.debug && BL.prices[p.id]) || `$${p.price.toFixed(2)}`;
 
 /** Lý do không mua được (hoặc null nếu mua được) */
 export function blockReason(id, force = false) {
@@ -34,7 +50,15 @@ export async function buy(id, opt = {}) {
   if (why) return { ok: false, reason: why };
   if (p.pickElement && !opt.element) return { ok: false, reason: t('iap.choose_an_element_first') };
   // Bản release: KHÔNG bao giờ dùng nhà cung cấp giả lập (sẽ phát quà miễn phí). Tới khi tích hợp Google Play Billing thì cửa hàng tạm khóa.
-  if (!FLAGS.debug) return { ok: false, reason: t('iap.store_unavailable') };
+  if (!FLAGS.debug) {
+    if (!BL.available()) return { ok: false, reason: t('iap.store_unavailable') };
+    const r = await BL.buy(id, opt);
+    if (r.ok) return r;
+    if (r.code === 'cancel') return { ok: false, reason: t('common.cancelled') };
+    if (r.code === 'pending') return { ok: false, reason: t('iap.pending') };
+    if (r.code === 'unavailable' || r.code === 'not_loaded') return { ok: false, reason: t('iap.store_unavailable') };
+    return { ok: false, reason: t('iap.purchase_failed') };
+  }
   if (!IAP.instant) {
     const yes = await IAP.confirm(p);
     if (!yes) return { ok: false, reason: t('common.cancelled') };

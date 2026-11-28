@@ -33,6 +33,7 @@ export class App {
     window.addEventListener('pointerdown', unlock);
     Audio.setEnabled(S.settings.sound); Audio.setMusic(S.settings.music); Audio.setHaptics(S.settings.haptics);
     this.home = new Home(db, this);
+    IAPm.IAP.onRestored = (p) => { toast(t('iap.restored', { name: p.name })); try { this.home.refreshTop(); } catch (e) { /* chưa dựng */ } };
     this.battle = new BattleScreen(db, this);
     if (this.landscape) this.battle.relayout(true);
     OR.lockNative(); setTimeout(() => OR.lockNative(), 1500);

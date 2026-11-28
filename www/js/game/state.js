@@ -39,7 +39,7 @@ export function newSave() {
     piggy: 0, vip: false,
     pass: { owned: false, clears: 0, freeClaimed: {}, premClaimed: {}, skinPicked: false },
     card: { days: 0, lastClaim: '' },
-    purchases: {}, firstBuyAt: {},
+    purchases: {}, firstBuyAt: {}, iap: { tokens: {}, pending: {} },
     stats: { playMs: 0, days: {}, tier4Merged: false, essenceShortTimes: 0, loseKey: '', loseStreak: 0, firstSession: t, tutorialDone: false, wins: 0, totalMerges: 0 },
     popups: { shown: {}, shownAt: {}, perDay: { date: '', n: 0 }, dismiss: {}, disabledUntil: {}, active: {}, lastPurchaseAt: 0, seen: {} },
     settings: { sound: true, music: true, haptics: true, autostart: true, speed: 1, orient: 'portrait', boardTheme: 'auto' },

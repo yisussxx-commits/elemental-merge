@@ -1,0 +1,93 @@
+name: Build Release AAB
+
+# Chạy tay (Actions -> Build Release AAB -> Run workflow). Không chạy mỗi lần push.
+# Có đủ 4 secret (KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS, KEY_PASSWORD) => AAB được ký bằng khóa upload của bạn.
+# Thiếu secret => vẫn build nhưng AAB KHÔNG ký (chỉ để kiểm tra R8/biên dịch, Play sẽ từ chối).
+on:
+  workflow_dispatch:
+
+jobs:
+  aab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Android SDK (platform 36)
+        uses: android-actions/setup-android@v3
+        with:
+          packages: "platform-tools platforms;android-36 build-tools;36.0.0"
+
+      - name: Cache Gradle
+        uses: actions/cache@v5
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ runner.os }}-${{ hashFiles('android/**/*.gradle', 'android/gradle/wrapper/gradle-wrapper.properties') }}
+
+      - name: Web assets + Capacitor sync
+        run: |
+          echo "sdk.dir=$ANDROID_HOME" > android/local.properties
+          npm ci --no-audit --no-fund
+          node scripts/gen-data.mjs > /dev/null
+          node scripts/test-popups.mjs | tail -1
+          node scripts/sync-web.mjs
+          npx cap sync android
+
+      - name: Keystore (nếu có secret)
+        id: ks
+        env:
+          KS_B64: ${{ secrets.KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          if [ -n "$KS_B64" ] && [ -n "$KS_PASS" ] && [ -n "$KEY_ALIAS" ] && [ -n "$KEY_PASS" ]; then
+            echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+            {
+              echo "storeFile=$RUNNER_TEMP/upload.jks"
+              echo "storePassword=$KS_PASS"
+              echo "keyAlias=$KEY_ALIAS"
+              echo "keyPassword=$KEY_PASS"
+            } > android/keystore.properties
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+            echo "Đã nạp khóa ký."
+          else
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::Thiếu secret khóa ký: AAB sẽ KHÔNG ký, không tải lên Play được."
+          fi
+
+      - name: Gradle bundleRelease + assembleRelease
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon bundleRelease assembleRelease
+
+      - name: Dọn khóa ký
+        if: always()
+        run: rm -f android/keystore.properties "$RUNNER_TEMP/upload.jks"
+
+      - name: Gom kết quả
+        run: |
+          mkdir -p out
+          cp android/app/build/outputs/bundle/release/*.aab out/ElementalMerge-release.aab
+          cp android/app/build/outputs/apk/release/*.apk out/ElementalMerge-release.apk
+          cp android/app/build/outputs/mapping/release/mapping.txt out/mapping.txt 2>/dev/null || echo "không có mapping.txt"
+          ls -l out
+
+      - uses: actions/upload-artifact@v5
+        with:
+          name: ElementalMerge-release-${{ steps.ks.outputs.signed == 'true' && 'signed' || 'UNSIGNED' }}
+          path: out/
+          if-no-files-found: error

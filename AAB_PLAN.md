@@ -10,19 +10,19 @@ Cập nhật 27/11/2026. Bản phát hành đầu tiên dự kiến: **1.0.0 (ve
 | Việc | Trạng thái |
 |---|---|
 | Target SDK 36, minSdk 24, Capacitor 6 | Xong |
-| Phiên bản hiện tại | `0.4.1` (versionCode 1). **[CHƯA]** đổi thành `1.0.0` / versionCode `100` trong `android/app/build.gradle` và `CONFIG.VERSION` (`www/js/game/app.js`) khi chốt phát hành |
+| Phiên bản hiện tại | `0.5.3` (versionCode 1). **[CHƯA]** đổi thành `1.0.0` / versionCode `100` trong `android/app/build.gradle` và `CONFIG.VERSION` (`www/js/game/app.js`) khi chốt phát hành |
 | Bản RELEASE: ẩn Debug Menu, `window.__app`, IAP giả lập (cờ `build-flags.json` theo biến thể Gradle); `webContentsDebuggingEnabled` tắt | Xong, đã test headless (`scripts/ui-release.mjs`). **[CHƯA] build release thật trên máy** |
-| R8 + shrinkResources + ProGuard rules (`OrientationBridge`) | Đã bật. **[CHƯA] chưa biên dịch/chơi thử bản release** (cloud không có Android SDK) |
+| R8 + shrinkResources + ProGuard rules (`OrientationBridge`, `BillingBridge`) | Đã bật. **[CHƯA] chưa biên dịch/chơi thử bản release** (cloud không có Android SDK) |
 | Quyền manifest | `VIBRATE`, `com.android.vending.BILLING`. Không `INTERNET`, không `AD_ID`. Khai `appCategory="game"` để được miễn quy định bỏ qua khóa hướng màn hình trên máy lớn (Android 16) |
 | Quảng cáo / theo dõi bên thứ 3 | Không có |
-| Google Play Billing 8 | **[CHƯA]** chưa tích hợp. Bản release hiện chặn mọi lần mua ("Store is not available right now") |
+| Google Play Billing 8.3.0 | Code đã viết (`BillingBridge.java`, `billing.js`); luồng JS có test giả lập (`ui-billing.mjs`). **[CHƯA] Java chưa biên dịch, chưa mua thử trên máy thật** |
 | Tỉ lệ rơi vật phẩm ngẫu nhiên | Không cần: không có rương/vòng quay ngẫu nhiên, mọi gói là nội dung cố định hoặc tự chọn hệ |
 | Khóa tải lên `upload-keystore.jks` + `android/keystore.properties` | **[CHƯA]** tạo theo `RELEASE_CHECKLIST.md` mục 1–2. **Sao lưu 2 file ra 2 nơi** |
-| Trang web: giới thiệu, `/privacy`, `/terms` (VI + EN) | **[CHƯA]** cần email hỗ trợ. Đề xuất Firebase Hosting, site `elemental-merge-app` như các game khác |
+| Trang web: giới thiệu, `/privacy`, `/terms` (VI + EN) | Bản nháp HTML ở `store/legal/` (còn trống email, tên nhà phát triển, ngày). **[CHƯA]** host.  Đề xuất Firebase Hosting, site `elemental-merge-app` như các game khác |
 | `app-ads.txt` | Không cần (không có quảng cáo) |
-| Ảnh Store: `store/icon-512.png`, `store/feature-1024x500.png`, 7 ảnh chụp 1080×2160 có chú thích `store/screenshots/{vi-VN,en-US}/01–07.png` | Xong (ảnh dựng từ bản dev trên trình duyệt; nên thay bằng ảnh máy thật nếu muốn đẹp hơn) |
-| Chữ trang Store `store/listing/{vi-VN,en-US}/` (title, short, full, notes) | Xong, bản nháp để bạn duyệt |
-| Cân bằng | Easy 99% · Medium 72% (mục tiêu 55–65%) · Hard 23% (mục tiêu 30–40%). Spam Lửa thắng được Medium (77%). **[CHƯA]** chỉnh |
+| Ảnh Store: `store/icon-512.png`, `store/feature-1024x500.png`, 7 ảnh chụp 1080×2160 có chú thích `store/screenshots/{vi-VN,en-US}/01–07.png` | Có nhưng CŨ (chụp từ bản 0.4, chưa có Lightning/Daily/Boss Rush). Nên chụp lại từ máy thật hoặc bản mới trước khi gửi |
+| Chữ trang Store `store/listing/{vi-VN,en-US}/` (title, short, full, notes) | Xong, đã cập nhật cho 5 hệ/30 sinh vật, Daily, Boss Rush, Bestiary. Bản nháp để bạn duyệt |
+| Cân bằng | Bot mô phỏng lần đầu qua ải: Easy 99% · Medium 62% · Hard 36%. Endless có "bức tường" boss ~wave 39/48 (nhiều khả năng do bot, chưa xác nhận bằng người). Cần người chơi thật xác nhận |
 | UI/UX còn lại (hint Medium/Hard, cảnh báo Hard, nút merge nhanh, chữ nhỏ, Collection cho 6 quái đặc biệt) | **[CHƯA]** |
 
 ## 2. Sản phẩm cần tạo trên Play Console (Monetize → In-app products)
@@ -106,9 +106,9 @@ Dự kiến: PEGI 7 / ESRB Everyone 10+, nhãn "In-app purchases".
 | Bước | Việc | Ai |
 |---|---|---|
 | 1 | Build `assembleRelease` trên máy và chơi thử (R8, xoay màn hình, lưu/mở lại), gửi lỗi nếu có | Bạn → Claude |
-| 2 | Tích hợp Google Play Billing 8 cho 8 SKU (xác minh, acknowledge, khôi phục mua hàng), thay IAP giả lập | Claude + Bạn (test trên máy thật) |
+| 2 | Google Play Billing 8: code xong; cần Actions biên dịch + test mua thật trên máy (license tester) | Claude + Bạn |
 | 3 | Chỉnh cân bằng (Lửa/Nước, Medium/Hard) và UI/UX còn lại | Claude |
-| 4 | Gửi email hỗ trợ → Claude làm trang `/privacy`, `/terms` và deploy | Bạn → Claude |
+| 4 | Điền email/tên/ngày vào `store/legal/*.html` rồi host, dán URL vào Play Console | Bạn |
 | 5 | Tạo keystore, đổi phiên bản 1.0.0 / vc100, build AAB đã ký | Bạn (Claude hướng dẫn) |
 | 6 | Tạo app trên Play Console, tải AAB lên **Internal testing**, bật Play App Signing | Bạn |
 | 7 | Tạo 8 sản phẩm ở mục 2, test mua thử bằng tài khoản license tester | Bạn |

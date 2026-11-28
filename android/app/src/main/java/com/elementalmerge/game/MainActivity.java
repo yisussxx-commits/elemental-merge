@@ -21,6 +21,8 @@ import com.getcapacitor.BridgeActivity;
  */
 public class MainActivity extends BridgeActivity {
 
+    private BillingBridge billing;
+
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -44,6 +46,12 @@ public class MainActivity extends BridgeActivity {
             getBridge().getWebView().addJavascriptInterface(new OrientationBridge(), "EMNative");
         } catch (Exception ignored) {
             // không có cầu nối: web vẫn tự đổi bố cục theo kích thước cửa sổ
+        }
+        try {
+            billing = new BillingBridge(this, getBridge().getWebView());
+            getBridge().getWebView().addJavascriptInterface(billing, "EMBilling");
+        } catch (Exception ignored) {
+            // không có Billing: JS thấy window.EMBilling undefined => cửa hàng báo "không khả dụng"
         }
     }
 
