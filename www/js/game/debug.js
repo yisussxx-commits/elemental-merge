@@ -7,6 +7,7 @@ import * as IAPm from './iap.js';
 import { sfx } from './audio.js';
 import { showOffer, purchaseFlow } from './ui_common.js';
 import { t } from './i18n.js';
+import { openSoakMenu } from './soak.js';
 
 export function openDebug(app) {
   const db = app.db;
@@ -56,6 +57,7 @@ export function openDebug(app) {
       btn(t('debug.1_hour'), () => { clock.offsetMs += 3600e3; ST.rollDaily(); toast(t('debug.1_hour')); }), btn(t('debug.1_day'), () => { clock.offsetMs += 86400e3; ST.rollDaily(); app.home.render(); toast(t('debug.1_day')); }),
       btn(t('debug.7_days'), () => { clock.offsetMs += 7 * 86400e3; ST.rollDaily(); app.home.render(); toast(t('debug.7_days')); }), btn(t('debug.5_min_playtime'), () => { S.stats.playMs += 300e3; ST.persist(); toast(t('debug.added_5_min_playtime')); }),
       btn(t('debug.back_to_real_time'), () => { clock.offsetMs = 0; toast(t('debug.real_time')); })),
+    sec('Soak test', btn('Soak test (treo máy)', () => { m.close(); openSoakMenu(app); })),
     sec(t('debug.other'),
       btn(t('debug.add_daily_login_gift'), () => { S.login.pending = true; S.login.day = (S.login.day % 7) + 1; ST.persist(); app.home.render(); }),
       btn(t('common.delete_data'), async () => { const r = await msgBox(t('debug.delete_data'), '', [{ t: t('common.cancel'), v: false }, { t: t('common.delete'), v: true }]); if (r) { ST.resetAll(); m.close(); app.backHome(); } })),

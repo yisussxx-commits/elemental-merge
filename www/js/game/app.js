@@ -16,7 +16,7 @@ import { t } from './i18n.js';
 import * as OR from './orient.js';
 
 // DEBUG được main.js gán từ build-flags.json trước khi tạo App; mặc định false (fail-closed).
-export const CONFIG = { DEBUG: false, VERSION: '0.5.1' };
+export const CONFIG = { DEBUG: false, VERSION: '0.5.2' };
 
 export class App {
   constructor(db) { this.db = db; }
@@ -141,6 +141,7 @@ export class App {
 
   // ---------- kết thúc lượt chơi ----------
   onRunEnd({ win, timeout, cfg, run, screen }) {
+    if (this.soak?.active) return this.soak.onRunEnd(run);
     PM.noteRun(run, cfg.diff, cfg.stageNo);
     if (cfg.rush) return this.rushResult(run, screen, cfg);
     if (cfg.daily) return this.dailyResult(run, screen, cfg);
