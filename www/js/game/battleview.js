@@ -151,7 +151,7 @@ export class BattleScreen {
     const endless = cfg.mode === 'endless';
     const open = ST.openCells(cfg.stageNo || 1, endless);
     this.run = new Run(this.db, { mode: cfg.mode, stageNo: cfg.stageNo || 1, diff: cfg.diff || 'easy', meta: { ...S.meta }, open, daily: cfg.daily || null, rush: cfg.rush || null });
-    this.buyTier = 1;
+    this.buyTier = 1; this._hintKey = '';
     this.fx.clear();
     this.ghosts = []; this.projs = []; this.arcs = []; this.flashes = []; this.dmgT = new Map(); this.lblT = new Map();
     this.speed = Math.min(S.settings.speed || 1, Math.max(...ST.speedOptions()));
@@ -247,7 +247,17 @@ export class BattleScreen {
       return h('button', { class: 'chip sp', onclick: () => { sfx('click'); toast(`${d.name}: ${d.desc}`); } }, h('b', null, `${d.name} ×${n}`));
     });
   }
+  /** Bàn đầy, không còn ô ghép được mà vẫn dư Xu: nhắc bán quân yếu (mỗi wave một lần) */
+  fullBoardHint() {
+    const run = this.run;
+    if (run.phase !== 'prep' || run.board.freeCount() > 0 || run.board.anyMerge() || run.xu < this.db.rules.board.buyCost) return;
+    if (this._hintKey === `${run.waveNo}:${run.mode}`) return;
+    this._hintKey = `${run.waveNo}:${run.mode}`;
+    toast(t('battleview.board_full_hint', { xu: run.xu }), 'ok');
+    this.sellZone.classList.remove('shake'); void this.sellZone.offsetWidth; this.sellZone.classList.add('shake');
+  }
   refresh() {
+    this.fullBoardHint();
     const run = this.run;
     const cost = this.db.rules.board.buyCost;
     this.xuBox.innerHTML = '';

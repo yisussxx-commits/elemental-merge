@@ -200,8 +200,8 @@ write('stage_rules.json', {
   },
   endless: {
     unlockAfter: 'easy_chapter1',
-    baseCR: 300, growth: 1.07, bossEvery: 10, bossMult: 1.2,
-    xuStart: 60, xuPerWave: 45,
+    baseCR: 300, growth: 1.07, bossEvery: 10, bossMult: 1.1,
+    xuStart: 80, xuPerWave: 45,
     // Tiêu Xu thừa: (1) thăng sao quân đã đạt dạng cuối (cấp 4 / hybrid) (2) mua thẳng quân cấp 2/3/4 (đắt hơn, mở khóa theo wave)
     star: { max: 5, bonusPerStar: 0.12, costs: [40, 60, 85, 120, 170] },
     directBuy: { premium: 1.5, unlockWave: { 2: 5, 3: 12, 4: 20 } },
@@ -209,7 +209,7 @@ write('stage_rules.json', {
     // Thử thách ngày: 15 wave kiểu Endless (độ khó dịch +waveOffset), chỉ được mua 2 hệ, 1 anomaly cố định cả ván; chọn theo số ngày (không RNG)
     daily: {
       rush: { waves: [10, 20, 40], xu: [900, 700, 700], rewards: [{ gold: 300 }, { gold: 400, gems: 10 }, { gold: 600, gems: 30, essenceChoice: 2 }] },
-      waves: 15, waveScale: 3, xuBonus: 40, stars: [5, 12, 15],
+      waves: 15, waveScale: 3, xuBonus: 20, stars: [5, 12, 15],
       pairs: [['fire', 'water'], ['fire', 'earth'], ['fire', 'wind'], ['fire', 'lightning'], ['water', 'earth'], ['water', 'wind'], ['water', 'lightning'], ['earth', 'wind'], ['earth', 'lightning'], ['wind', 'lightning']],
       rewards: [{ gold: 300 }, { gold: 300, gems: 10, essenceChoice: 1 }, { gold: 400, gems: 20, essenceChoice: 2 }],
     },

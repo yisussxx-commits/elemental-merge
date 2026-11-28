@@ -557,5 +557,6 @@
   "app.theme_ember": "Ember",
   "app.theme_locked_dailyStars": "Earn {n} Daily Challenge stars to unlock",
   "skins.boardThemes.ember.name": "Emberforge",
-  "skins.boardThemes.ember.hint": "Earn 15 Daily Challenge stars in total"
+  "skins.boardThemes.ember.hint": "Earn 15 Daily Challenge stars in total",
+  "battleview.board_full_hint": "Board full and nothing to merge — sell a weak unit to spend your {xu} coins."
 }

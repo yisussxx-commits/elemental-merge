@@ -16,7 +16,7 @@ import { t } from './i18n.js';
 import * as OR from './orient.js';
 
 // DEBUG được main.js gán từ build-flags.json trước khi tạo App; mặc định false (fail-closed).
-export const CONFIG = { DEBUG: false, VERSION: '0.5.0' };
+export const CONFIG = { DEBUG: false, VERSION: '0.5.1' };
 
 export class App {
   constructor(db) { this.db = db; }

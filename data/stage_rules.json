@@ -112,8 +112,8 @@
     "baseCR": 300,
     "growth": 1.07,
     "bossEvery": 10,
-    "bossMult": 1.2,
-    "xuStart": 60,
+    "bossMult": 1.1,
+    "xuStart": 80,
     "xuPerWave": 45,
     "star": {
       "max": 5,
@@ -149,7 +149,7 @@
       },
       "waves": 15,
       "waveScale": 3,
-      "xuBonus": 40,
+      "xuBonus": 20,
       "stars": [5, 12, 15],
       "pairs": [
         ["fire", "water"],
