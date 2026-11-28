@@ -119,7 +119,8 @@ echo === XONG ===
 echo Ket qua trong: %CD%\%OUT%
 echo Da tra man hinh ve binh thuong. Gui thu muc nay cho Claude ^(hoac de nguyen, Claude doc duoc qua thu muc da gan^).
 start "" explorer "%CD%\%OUT%"
-pause
+echo Tu dong dong cua so sau 5 giay...
+timeout /t 5 /nobreak >nul
 exit /b 0
 
 :fail

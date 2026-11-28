@@ -72,7 +72,8 @@ echo.
 echo === XONG ===
 echo File APK: %CD%\build\ElementalMerge-debug.apk
 start "" explorer "%CD%\build"
-pause
+echo Tu dong dong cua so sau 5 giay...
+timeout /t 5 /nobreak >nul
 exit /b 0
 
 :fail
