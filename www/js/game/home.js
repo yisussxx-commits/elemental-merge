@@ -36,10 +36,14 @@ export class Home {
   render() {
     this.clearTimers();
     const r = this.root;
+    // Giữ vị trí cuộn khi vẽ lại cùng một tab (vd. bấm Upgrade/Claim không được nhảy về đầu trang); đổi tab thì về đầu.
+    const keep = this.body && this._tabRendered === this.tab ? this.body.scrollTop : 0;
     r.innerHTML = '';
     this.body = h('div', { class: 'home-body' });
     r.append(this.topBar(), this.body, this.nav());
     ({ campaign: () => this.campaign(), upgrade: () => this.upgrade(), codex: () => this.codex(), missions: () => this.missions(), shop: () => this.shop() })[this.tab]();
+    this._tabRendered = this.tab;
+    if (keep) { this.body.scrollTop = keep; requestAnimationFrame(() => { if (this.body) this.body.scrollTop = keep; }); }
   }
   topBar() {
     this.topEls = {
@@ -76,9 +80,9 @@ export class Home {
     this.timers.push(setInterval(() => { f = (f + 1) % 4; const n = spriteCanvas(bossDef.sprite, bossDef.palettes[diffIdx], 2.2, f); sc.getContext('2d').clearRect(0, 0, 64, 64); sc.getContext('2d').drawImage(n, 0, 0, 64, 64); }, 320));
     const dom = first.dominant;
     const hdr = h('div', { class: 'chap-head' },
-      h('button', { class: 'btn small', disabled: ch <= 1, onclick: () => { this.chapter--; sfx('click'); this.render(); } }, '◀'),
+      h('button', { class: 'btn small nav-arrow', disabled: ch <= 1, onclick: () => { this.chapter--; sfx('click'); this.render(); } }, '◀'),
       h('div', { class: 'chap-title' }, h('small', null, t('home.chapter', { ch })), h('b', null, t('home.zone', { p0: EL_NAME[dom] })), h('span', null, icon(dom, 16), t('home.counter_with'), icon(counterOf(db, dom), 16), EL_NAME[counterOf(db, dom)])),
-      h('button', { class: 'btn small', disabled: ch >= 3, onclick: () => { this.chapter++; sfx('click'); this.render(); } }, '▶'));
+      h('button', { class: 'btn small nav-arrow', disabled: ch >= 3, onclick: () => { this.chapter++; sfx('click'); this.render(); } }, '▶'));
     const diffTabs = h('div', { class: 'seg' }, DIFFS.map((d) => {
       const open = true;   // cả 3 độ khó luôn chọn được
       return h('button', { class: `${this.diff === d ? 'on' : ''} ${open ? '' : 'lock'} d-${d}`, onclick: () => {

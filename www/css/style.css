@@ -353,3 +353,6 @@ body, button, input, textarea, select { font-family: var(--font); letter-spacing
 
 /* Chữ phụ tối thiểu 13px (UI co theo màn hình nên 11–12px thực tế chỉ còn ~8dp, khó đọc với font pixel) */
 .login-day small, .login-day > div:first-child, .wild-bar small { font-size: 13px; }
+.nav-arrow { min-width: 56px; min-height: 48px; font-size: 22px; }
+.icon-btn { width: 54px; height: 50px; }
+.landscape .icon-btn { width: 48px; height: 44px; }

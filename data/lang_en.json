@@ -570,5 +570,6 @@
   "loading.tip_5": "Tip: Check the enemy bar to pick the element that counters them.",
   "iap.pending": "Payment is pending. The reward arrives when Google Play confirms it.",
   "iap.purchase_failed": "Purchase failed. You were not charged, or Google Play will refund it.",
-  "iap.restored": "Purchase restored: {name}"
+  "iap.restored": "Purchase restored: {name}",
+  "battleview.fighting": "Fighting..."
 }

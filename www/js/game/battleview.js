@@ -286,7 +286,7 @@ export class BattleScreen {
     const prep = run.phase === 'prep';
     this.fightBtn.classList.toggle('dis', !prep);
     this.sellZone.classList.toggle('dis', !prep);
-    this.fightBtn.firstChild.textContent = prep ? (run.board.units().length ? t('battleview.fight') : t('battleview.fight')) : '...';
+    this.fightBtn.firstChild.textContent = prep ? t('battleview.fight') : t('battleview.fighting');
   }
 
   // ---------------- Thao tác ----------------
