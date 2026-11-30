@@ -285,14 +285,6 @@ export class Home {
   missions() {
     const db = this.db, b = this.body;
     ST.rollDaily();
-    b.append(h('div', { class: 'section-title' }, t('ach.title')));
-    for (const a of db.missions.achievements) {
-      const p = Math.min(a.value, ST.achProgress(a)), done = ST.achDone(a), claimed = !!S.ach.claimed[a.id];
-      b.append(h('div', { class: `mission ${claimed ? 'claimed' : ''}` },
-        h('div', { class: 'm-main' }, h('b', null, t(`ach.${a.type}`, { n: a.value })), h('div', { class: 'bar' }, h('i', { style: { width: `${(p / a.value) * 100}%` } })), h('small', null, `${fmtFull(p)}/${fmtFull(a.value)}`)),
-        h('div', { class: 'chips' }, grantChips([{ k: 'gems', n: a.gems }])),
-        h('button', { class: `btn small ${done && !claimed ? 'primary' : 'dis'}`, onclick: async () => { const it = ST.claimAch(a); if (it) { await rewardPopup(t('ach.title'), it); this.render(); } } }, claimed ? t('home.claimed') : t('common.claim'))));
-    }
     b.append(h('div', { class: 'section-title' }, t('home.daily_missions')));
     for (const m of db.missions.daily) {
       const p = Math.min(m.target, S.daily.prog[m.type]);
@@ -317,6 +309,14 @@ export class Home {
       b.append(h('div', { class: 'section-title' }, t('home.monthly_card')), h('div', { class: 'mission' }, h('div', { class: 'm-main' }, h('b', null, t('home.daily_reward')), h('small', null, t('home.days_left', { days: S.card.days }))),
         h('button', { class: `btn small ${IAPm.cardDailyReady() ? 'primary' : 'dis'}`, onclick: async () => { const it = IAPm.claimCardDaily(); if (it) { await rewardPopup(t('home.monthly_card_2'), it); this.render(); } } }, IAPm.cardDailyReady() ? t('common.claim') : t('home.claimed'))));
     }
+    b.append(h('div', { class: 'section-title' }, t('ach.title')));
+    for (const a of db.missions.achievements) {
+      const p = Math.min(a.value, ST.achProgress(a)), done = ST.achDone(a), claimed = !!S.ach.claimed[a.id];
+      b.append(h('div', { class: `mission ${claimed ? 'claimed' : ''}` },
+        h('div', { class: 'm-main' }, h('b', null, t(`ach.${a.type}`, { n: a.value })), h('div', { class: 'bar' }, h('i', { style: { width: `${(p / a.value) * 100}%` } })), h('small', null, `${fmtFull(p)}/${fmtFull(a.value)}`)),
+        h('div', { class: 'chips' }, grantChips([{ k: 'gems', n: a.gems }])),
+        h('button', { class: `btn small ${done && !claimed ? 'primary' : 'dis'}`, onclick: async () => { const it = ST.claimAch(a); if (it) { await rewardPopup(t('ach.title'), it); this.render(); } } }, claimed ? t('home.claimed') : t('common.claim'))));
+    }
   }
 
   // ---------------- Shop ----------------
@@ -337,7 +337,6 @@ export class Home {
     b.append(h('div', { class: 'section-title small' }, t('home.gem_packs')));
     const order = ['gems_s', 'card30', 'vip', 'pass', 'mastery', 'whale_max'];
     for (const id of order) b.append(this.productCard(db.products[id]));
-    b.append(h('div', { class: 'product locked' }, icon('lock', 26), h('div', { class: 'p-main' }, h('b', null, t('home.99_99_pack')), h('small', null, t('home.coming_in_v1_1_with')))));
     if (IAPm.cardDailyReady()) b.append(h('button', { class: 'btn primary wide', onclick: async () => { const it = IAPm.claimCardDaily(); await rewardPopup(t('home.monthly_card_2'), it); this.render(); } }, t('home.claim_today_s_monthly_card')));
 
     b.append(h('div', { class: 'section-title' }, t('home.gem_shop')));

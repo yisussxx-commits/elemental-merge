@@ -45,7 +45,7 @@
   "common.delete": "Delete",
   "app.data_deleted": "Data deleted",
   "common.delete_data": "Delete data",
-  "app.elemental_merge_fully_iap_funded": "Elemental Merge {VERSION} · Fully IAP-funded, no ads. Cloud Save: coming in v1.1.",
+  "app.elemental_merge_fully_iap_funded": "Elemental Merge {VERSION} · Fully IAP-funded, no ads.",
   "common.close": "Close",
   "app.back_up_data": "Back up data",
   "app.copy_the_code_below_to": "Copy the code below to keep a backup. To restore, paste an old code and tap Restore.",
